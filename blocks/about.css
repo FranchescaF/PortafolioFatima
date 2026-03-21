@@ -1,158 +1,148 @@
-/* About Section */
 .about {
-  padding: 0px;
-  text-align: left;
   display: flex;
-  flex-direction: row;
-  justify-content: space-around;
-  font-family: "Montserrat", sans-serif;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 5% 60px;
 }
 
+/* Ocultar contenido extra */
 .hidden {
-  display: none;
+  display: none !important;
 }
 
-.about__content {
-  max-width: 100%;
-}
+/* --- Título Pegajoso --- */
 .about__title {
-  font-size: 101px;
-  margin-bottom: 20px;
-  font-family: "Bebas Neue", Arial, serif;
-  margin-top: 0px;
-  align-items: center;
+  font-family: var(--font-title);
+  font-size: clamp(2.5rem, 6vw, 4.5rem); /* Texto fluido */
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.1;
+  /* Efecto Sticky para Desktop */
+  position: sticky;
+  top: 120px;
+  height: fit-content;
+  flex: 1; /* Ocupa el espacio izquierdo */
+}
+
+/* --- Contenedor de Texto --- */
+.about__content {
+  flex: 2; /* Ocupa el doble de espacio a la derecha */
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
 .about__subtitle {
-  font-size: 1.2em;
-  margin-bottom: 20px;
-  color: #c7c7c7;
+  font-family: var(--font-title);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.4;
 }
 
 .about__paragraph {
-  font-size: 1em;
-  line-height: 1.5;
-  margin-bottom: 30px;
-  color: #c7c7c7;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
 }
 
+/* --- Tarjeta de Highlights (Lo que aparece al hacer clic) --- */
+.about__more-text {
+  background-color: #ffffff; /* Fondo blanco sólido para resaltar */
+  padding: 32px;
+  border-radius: 16px;
+  border: 1px solid rgba(15, 23, 42, 0.05);
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.05);
+  /* Animación suave al aparecer */
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about__highlights-title {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+  margin-bottom: 20px;
+}
+
+.about__list {
+  list-style: none; /* Quitamos los puntos por defecto */
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Detalles visuales para cada elemento de la lista */
+.about__list li {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  padding-left: 16px;
+  border-left: 3px solid var(--accent-color); /* Línea azul a la izquierda */
+}
+
+.about__list strong {
+  color: var(--text-primary); /* Resaltamos lo importante en texto oscuro */
+}
+
+/* --- Enlace "More about me" --- */
 .about__link {
-  font-size: 1.2em;
-  color: #d3e97a;
-  text-decoration: none;
-  font-weight: bold;
-  cursor: pointer;
-  border-bottom: 2px solid #d3e97a;
-  transition: color 0.3s ease, border-bottom 0.3s ease;
+  align-self: flex-start; /* Evita que ocupe todo el ancho */
+  font-family: var(--font-text);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--accent-color);
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent; /* Preparado para la animación */
 }
 
 .about__link:hover {
-  color: #ffffff;
-  border-bottom: 2px solid #ffffff;
+  border-bottom-color: var(--accent-color);
 }
 
-.about__more-text {
-  color: #c7c7c7;
-}
-
-/* Adaptabilidad para pantallas grandes (Desktop) */
-@media (min-width: 1024px) {
+/* ==========================================================================
+   RESPONSIVE (Tablets y Móviles)
+   ========================================================================== */
+@media (min-width: 992px) {
+  /* A partir de pantallas grandes, lo ponemos en dos columnas */
   .about {
-    display: flex;
     flex-direction: row;
-    justify-content: space-around;
-  }
-
-  .about__content {
-    width: 704px;
-    max-width: 100%;
-  }
-
-  .about__title {
-    font-size: 101px;
-  }
-
-  .about__subtitle {
-    font-size: 1.2em;
-  }
-
-  .about__paragraph {
-    font-size: 1em;
+    align-items: flex-start;
+    gap: 80px;
   }
 }
 
-/* Adaptabilidad para tabletas (pantallas medianas) */
-@media (min-width: 768px) and (max-width: 1023px) {
-  .about {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .about__content {
-    width: 80%;
-  }
-
+@media (max-width: 768px) {
   .about__title {
-    font-size: 70px;
-    text-align: center;
+    position: static; /* Quitamos el sticky en móviles porque no hay espacio */
+    margin-bottom: 16px;
   }
 
   .about__subtitle {
-    font-size: 1.1em;
-    text-align: center;
+    font-size: 1.25rem;
   }
 
   .about__paragraph {
-    font-size: 1em;
-    text-align: center;
-    margin-bottom: 20px;
-  }
-
-  .about__link {
-    font-size: 1.1em;
-    text-align: center;
-  }
-}
-
-/* Adaptabilidad para dispositivos móviles (pantallas pequeñas) */
-@media (max-width: 767px) {
-  .about {
-    flex-direction: column;
-    align-items: center;
-    padding: 0 20px;
-  }
-
-  .about__content {
-    width: 100%;
-  }
-
-  .about__title {
-    font-size: 45px;
-    text-align: center;
-    margin-top: 20px;
-  }
-
-  .about__subtitle {
-    font-size: 1em;
-    text-align: center;
-  }
-
-  .about__paragraph {
-    font-size: 0.9em;
-    line-height: 1.4;
-    text-align: center;
-    margin-bottom: 20px;
-  }
-
-  .about__link {
-    font-size: 1.1em;
-    text-align: center;
-    border-bottom: 2px solid #d3e97a;
+    font-size: 1rem;
   }
 
   .about__more-text {
-    font-size: 0.9em;
-    text-align: center;
-    margin-top: 20px;
+    padding: 24px; /* Un poco menos de espacio en celular */
+  }
+
+  .about__list li {
+    font-size: 0.95rem;
   }
 }

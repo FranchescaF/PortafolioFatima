@@ -1,87 +1,179 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portafolio Fatima Zelaya</title>
-    <meta name="author" content="Franchesca Fatima Zelaya" />
-    <meta name="description" content="La presente página web es mi portafolio de proyectos" />
-    <meta name="keywords" content="proyecto, html, css, Portafolio, js, java script" />
+
+    <title>Franchesca Zelaya | Full Stack Developer</title>
+
+    <meta name="author" content="Franchesca Zelaya" />
+    <meta
+      name="description"
+      content="Portfolio of Franchesca Zelaya, a Full Stack Developer specializing in React, Node.js, and modern web applications."
+    />
+    <meta
+      name="keywords"
+      content="Franchesca Zelaya, Full Stack Developer, Web Development, React, JavaScript, Node.js, HTML, CSS, Portfolio"
+    />
+
+    <meta
+      property="og:title"
+      content="Franchesca Zelaya | Full Stack Developer"
+    />
+    <meta
+      property="og:description"
+      content="Explore my projects, skills, and experience in web development."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="images/CV_PHOTO.png" />
+
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+
     <link rel="stylesheet" href="./pages/index.css" />
-    
   </head>
   <body>
     <header class="header">
-      <h3 class="header__title">FATIMA ZELAYA</h3>
-      <nav class="header__options">
-        <p class="header__option"><a href="#work">Work</a></p>
-        <p class="header__option"><a href="#about">About</a></p>
-        <p class="header__option"><a href="#contact">Contact</a></p>
+      <a href="#home" class="header__logo"
+        >FZ<span class="header__dot">.</span></a
+      >
+
+      <button
+        class="header__menu-btn"
+        aria-label="Toggle navigation"
+        id="menu-btn"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="header__nav" id="nav-menu">
+        <ul class="header__list">
+          <li class="header__item">
+            <a href="#home" class="header__link">Home</a>
+          </li>
+          <li class="header__item">
+            <a href="#skills" class="header__link">Skills</a>
+          </li>
+          <li class="header__item">
+            <a href="#work" class="header__link">Work</a>
+          </li>
+          <li class="header__item">
+            <a href="#about" class="header__link">About</a>
+          </li>
+          <li class="header__item">
+            <a href="#contact" class="header__link">Contact</a>
+          </li>
+        </ul>
       </nav>
     </header>
     <main class="main">
-      <section class="profile">
+      <section class="profile" id="home">
         <div class="profile__content">
-          <h1 class="profile__title">HI, I AM FATIMA ZELAYA</h1>
+          <span class="profile__greeting">👋 Hello World, I am</span>
+
+          <h1 class="profile__title">FRANCHESCA ZELAYA</h1>
+          <h2 class="profile__role">Full Stack Developer</h2>
+
           <p class="profile__subtitle">
-            A Full Stack Developer from Peru, passionate about creating
-            accessible and user-friendly websites.
+            Specializing in building scalable, user-centric web applications.
+            Currently pursuing a
+            <strong>Master's in Software Engineering</strong> and translating
+            complex problems into clean, efficient code.
           </p>
-          <div class="profile__redes">
-            <button class="profile__button">
-              <a href="https://wa.link/n5ouv0" id="openWindowButton"
-                >CONTACT ME<i class="profiles__circle fa-solid fa-circle"></i
-              ></a>
-            </button>
+
+          <div class="profile__actions">
             <a
-              class="profile__icon"
-              href="https://github.com/FranchescaF"
-              id="openWindowButton"
-              ><img class="icon" src="images/github.png"
-            /></a>
-            <a
-              class="profile__icon"
-              href="https://www.linkedin.com/in/franchesca-zelaya/"
-              id="openWindowButton"
-              ><img class="icon" src="images/linkdln.png"
-            /></a>
+              href="https://wa.link/n5ouv0"
+              target="_blank"
+              class="profile__button"
+            >
+              CONTACT ME <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+            <div class="profile__socials">
+              <a
+                class="profile__icon"
+                href="https://github.com/FranchescaF"
+                target="_blank"
+                aria-label="GitHub"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a
+                class="profile__icon"
+                href="https://www.linkedin.com/in/franchesca-zelaya/"
+                target="_blank"
+                aria-label="LinkedIn"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
           </div>
         </div>
-        <img src="images/Diseño sin título.png" class="profile__img" />
+
+        <div class="profile__image-wrapper">
+          <img
+            src="images/CV_PHOTO.png"
+            class="profile__img"
+            alt="Franchesca Zelaya - Full Stack Developer"
+          />
+        </div>
       </section>
-      <section class="arsenals">
-        <h2>My Skills</h2>
+      <section class="arsenals" id="skills">
+        <h2>Technical Arsenal & Skills</h2>
+
         <div class="section">
-            <h3>Programming Languages</h3>
-            <div class="tags">
-                <span class="tag tag-language">HTML</span>
-                <span class="tag tag-language">CSS/SCSS</span>
-                <span class="tag tag-language">JavaScript</span>
-                <span class="tag tag-language">TypeScript</span>
-            </div>
+          <h3>Programming Languages</h3>
+          <div class="tags">
+            <span class="tag tag-language">JavaScript (ES6+)</span>
+            <span class="tag tag-language">TypeScript</span>
+            <span class="tag tag-language">HTML5</span>
+            <span class="tag tag-language">CSS3 / SCSS</span>
+            <span class="tag tag-language">SQL</span>
+          </div>
         </div>
 
         <div class="section">
-            <h3>Technologies</h3>
-            <div class="tags">
-                <span class="tag tag-tech">Tailwind CSS</span>
-                <span class="tag tag-tech">React</span>
-                <span class="tag tag-tech">Express</span>
-                
-            </div>
+          <h3>Frameworks & Libraries</h3>
+          <div class="tags">
+            <span class="tag tag-tech">React</span>
+            <span class="tag tag-tech">Next.js</span>
+            <span class="tag tag-tech">Astro</span>
+            <span class="tag tag-tech">Svelte</span>
+            <span class="tag tag-tech">Tailwind CSS</span>
+            <span class="tag tag-tech">Node.js</span>
+            <span class="tag tag-tech">Express</span>
+          </div>
         </div>
 
         <div class="section">
-            <h3>Tools and Environments</h3>
-            <div class="tags">
-                <span class="tag tag-tools">Nodejs</span>
-                <span class="tag tag-tools">VS Code</span>
-                <span class="tag tag-tools">Git</span>
-                <span class="tag tag-tools">GitHub</span>
-                <span class="tag tag-tools">Postman</span>
-                <span class="tag tag-tools">Vercel</span>
-                
-            </div>
+          <h3>Cloud, Data & AI Integrations</h3>
+          <div class="tags">
+            <span class="tag tag-ai">Gemini API</span>
+            <span class="tag tag-ai">OpenAI API</span>
+            <span class="tag tag-ai">Azure (Blob Storage)</span>
+            <span class="tag tag-ai">Microsoft Fabric</span>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>CMS & Business Tools</h3>
+          <div class="tags">
+            <span class="tag tag-business">WordPress</span>
+            <span class="tag tag-business">Elementor</span>
+            <span class="tag tag-business">HubSpot CRM</span>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Tools, Testing & Methodologies</h3>
+          <div class="tags">
+            <span class="tag tag-tools">Git & GitHub</span>
+            <span class="tag tag-tools">Postman</span>
+            <span class="tag tag-tools">Figma</span>
+            <span class="tag tag-tools">Software Testing (QA/Unit)</span>
+            <span class="tag tag-tools">Agile / Scrum</span>
+            <span class="tag tag-tools">Vercel</span>
+          </div>
         </div>
       </section>
       <section class="projects" id="work">
@@ -93,79 +185,175 @@
           </p>
         </div>
         <div class="projects__list">
-          <!-- PROYECTO 1-->
           <div class="projects__one">
             <div class="one__conteiner1">
-              <div class="one__title-image">Web Project Around</div>
-              <img src="images/projects_1.png" class="one__image" />
+              <div class="one__title-image">Microsoft Fabric Pipeline</div>
+              <img
+                src="images/microsoft_hackathon.png"
+                class="one__image"
+                alt="Data Pipeline Architecture"
+              />
             </div>
             <div class="one__conteiner2">
-              <h4 class="one__title">Instagram Clone Page</h4>
+              <h4 class="one__title">
+                End-to-End Data Pipeline | "Del Dato a la Acción"
+              </h4>
               <p class="one__subtitle">
-                WEB PROJECT AROUND is an interactive website similar to
-                Instagram, where users can like and dislike photos, add and
-                delete photos, and change their username. The project uses CSS,
-                HTML, JavaScript, and tools such as Figma, Git, and GitHub. It
-                also incorporates object-oriented programming concepts.
+                Desarrollado durante la Hackathon presencial en las oficinas de
+                Microsoft Lima. Construcción de un pipeline de datos completo
+                (End-to-End) en Microsoft Fabric. La solución integró Azure Blob
+                Storage y SQL, implementando una arquitectura Medallion en
+                OneLake. El procesamiento culminó en la creación de Modelos
+                Semánticos y la visualización de reportes dinámicos en Power BI
+                para la toma de decisiones.
               </p>
               <div class="project-info">
                 <h2 class="project-info__title">Project Info</h2>
                 <div class="info">
                   <div class="info__item">
-                    <span class="info__title">Year</span>
+                    <span class="info__title">Tech Stack</span>
                     <span class="info__title">Role</span>
                   </div>
                   <div class="info__item">
-                    <span class="info__detail">2024</span>
-                    <span class="info__detail">Front-end Developer</span>
+                    <span class="info__detail"
+                      >Azure, Fabric, SQL, Power BI</span
+                    >
+                    <span class="info__detail">Data / Backend Developer</span>
                   </div>
                 </div>
               </div>
               <div class="button">
                 <a
-                  href="https://franchescaf.github.io/web_project_around/"
-                  class="button__live-demo"
-                  id="openWindowButton"
-                  >Live Demo <img src="images/flecha.png"
-                /></a>
-                <a
-                  href="https://github.com/FranchescaF/web_project_around"
+                  href="https://github.com/FranchescaF/data-to-action-hackathon"
                   class="button__github"
-                  id="openWindowButton"
-                  >See on GitHub <img src="images/github.png"
-                /></a>
+                  >Ver Arquitectura</a
+                >
               </div>
             </div>
           </div>
-          <!-- PROYECTO 2-->
+
           <div class="projects__one">
             <div class="one__conteiner1">
-              <div class="one__title-image">Kdrama Dataverse Chat</div>
-              <img src="images/Projects_2.png" class="one__image" />
+              <div class="one__title-image">She Builds Project</div>
+              <img
+                src="images/she_builds.jpg"
+                class="one__image"
+                alt="She Builds Preview"
+              />
             </div>
             <div class="one__conteiner2">
-              <h4 class="one__title">Page to chat with your favorite Kdrama</h4>
+              <h4 class="one__title">
+                She Builds | She Ships Global Hackathon
+              </h4>
               <p class="one__subtitle">
-                KDRAMA CHAT is an innovative interactive web application
-                designed for Kdrama fans. This platform integrates an immersive
-                chat experience, allowing users to interact with their favorite
-                dramas. With filters by genre, release year, and number of
-                episodes, users can explore and discover Kdramas. Additionally,
-                the application offers personalized chats, both individually and
-                in groups, using the OpenAI API to provide contextual and
-                relevant responses. Interaction with the API is securely managed
-                through an API key, ensuring a smooth and personalized user
-                experience.
+                Plataforma desarrollada para la competencia global She Ships. Me
+                encargué de la arquitectura del frontend, la lógica central de
+                la aplicación y las funcionalidades principales. El desarrollo
+                se basó en un stack fuertemente tipado para asegurar
+                escalabilidad, e incluyó la integración de Inteligencia
+                Artificial mediante la API de Google.
               </p>
               <div class="project-info">
                 <h2 class="project-info__title">Project Info</h2>
                 <div class="info">
                   <div class="info__item">
-                    <span class="info__title">Year</span>
+                    <span class="info__title">Tech Stack</span>
                     <span class="info__title">Role</span>
                   </div>
                   <div class="info__item">
-                    <span class="info__detail">2024</span>
+                    <span class="info__detail"
+                      >React, TS, Tailwind, Gemini API</span
+                    >
+                    <span class="info__detail">Full Stack Developer</span>
+                  </div>
+                </div>
+              </div>
+              <div class="button">
+                <a
+                  href="https://shebuildsweb.vercel.app/"
+                  class="button__live-demo"
+                  >Live Demo</a
+                >
+                <a
+                  href="https://github.com/FranchescaF/she_builds_web"
+                  class="button__github"
+                  target="_blank"
+                  >See on GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="projects__one">
+            <div class="one__conteiner1">
+              <div class="one__title-image">ChecaBien Platform</div>
+              <img
+                src="images/checabien.png"
+                class="one__image"
+                alt="ChecaBien Preview"
+              />
+            </div>
+            <div class="one__conteiner2">
+              <h4 class="one__title">ChecaBien | Equipo de Desarrollo</h4>
+              <p class="one__subtitle">
+                Colaboración activa en el equipo de desarrollo frontend para la
+                plataforma web ChecaBien. Mi enfoque principal está en la
+                construcción de interfaces de usuario de alto rendimiento y la
+                optimización de la experiencia web utilizando frameworks
+                modernos orientados a la velocidad y la arquitectura por
+                componentes.
+              </p>
+              <div class="project-info">
+                <h2 class="project-info__title">Project Info</h2>
+                <div class="info">
+                  <div class="info__item">
+                    <span class="info__title">Tech Stack</span>
+                    <span class="info__title">Role</span>
+                  </div>
+                  <div class="info__item">
+                    <span class="info__detail">Astro, Svelte, JavaScript</span>
+                    <span class="info__detail">Frontend Developer</span>
+                  </div>
+                </div>
+              </div>
+              <div class="button">
+                <a href="https://dev.checabien.com/" class="button__live-demo"
+                  >Live Demo</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="projects__one">
+            <div class="one__conteiner1">
+              <div class="one__title-image">Kdrama Dataverse Chat</div>
+              <img
+                src="images/Projects_2.png"
+                class="one__image"
+                alt="Kdrama Dataverse Preview"
+              />
+            </div>
+            <div class="one__conteiner2">
+              <h4 class="one__title">
+                Kdrama Dataverse | OpenAI API Integration
+              </h4>
+              <p class="one__subtitle">
+                Single Page Application (SPA) interactiva que permite a los
+                usuarios visualizar, filtrar y calcular métricas sobre series
+                asiáticas. El valor técnico diferencial es la integración segura
+                con la API de OpenAI para proporcionar un sistema de chat
+                contextualizado, gestionando asincronía y peticiones HTTP de
+                forma eficiente.
+              </p>
+              <div class="project-info">
+                <h2 class="project-info__title">Project Info</h2>
+                <div class="info">
+                  <div class="info__item">
+                    <span class="info__title">Tech Stack</span>
+                    <span class="info__title">Role</span>
+                  </div>
+                  <div class="info__item">
+                    <span class="info__detail">JavaScript, OpenAI API</span>
                     <span class="info__detail">Front-end Developer</span>
                   </div>
                 </div>
@@ -174,61 +362,15 @@
                 <a
                   href="https://dev-015-dataverse-chat-rho.vercel.app/"
                   class="button__live-demo"
-                  id="openWindowButton"
-                  >Live Demo <img src="images/flecha.png"
-                /></a>
+                  target="_blank"
+                  >Live Demo</a
+                >
                 <a
                   href="https://github.com/FranchescaF/DEV015-dataverse-chat"
                   class="button__github"
-                  id="openWindowButton"
-                  >See on GitHub <img src="images/github.png"
-                /></a>
-              </div>
-            </div>
-          </div>
-          <!-- PROYECTO 3 TEXT ANALYZER-->
-          <div class="projects__one">
-            <div class="one__conteiner1">
-              <div class="one__title-image">Text Analizer</div>
-              <img src="images/projects_3.png" class="one__image" />
-            </div>
-            <div class="one__conteiner2">
-              <h4 class="one__title">Page that acts as a text analyzer</h4>
-              <p class="one__subtitle">
-                This project is about a web application designed for users to
-                analyze text directly in the browser. When the user inputs text,
-                the application will display a series of specific indicators and
-                metrics about the number of characters, letters, numbers, and
-                other elements that have been entered. The project utilized
-                technologies such as HTML, CSS, and JavaScript, and employed
-                tools like GitHub, Git, and Figma.
-              </p>
-              <div class="project-info">
-                <h2 class="project-info__title">Project Info</h2>
-                <div class="info">
-                  <div class="info__item">
-                    <span class="info__title">Year</span>
-                    <span class="info__title">Role</span>
-                  </div>
-                  <div class="info__item">
-                    <span class="info__detail">2024</span>
-                    <span class="info__detail">Front-end Developer</span>
-                  </div>
-                </div>
-              </div>
-              <div class="button">
-                <a
-                  href="https://franchescaf.github.io/DEV015-text-analyzer/src/"
-                  class="button__live-demo"
-                  id="openWindowButton"
-                  >Live Demo <img src="images/flecha.png"
-                /></a>
-                <a
-                  href="https://github.com/FranchescaF/DEV015-text-analyzer"
-                  class="button__github"
-                  id="openWindowButton"
-                  >See on GitHub <img src="images/github.png"
-                /></a>
+                  target="_blank"
+                  >See on GitHub
+                </a>
               </div>
             </div>
           </div>
@@ -238,108 +380,117 @@
         <h1 class="about__title">ABOUT ME</h1>
         <div class="about__content">
           <p class="about__subtitle">
-            I am a full stack developer from Peru with a background in Textile
-            Engineering.
+            Professional Full Stack Developer & Software Engineering Graduate
+            Student.
           </p>
           <p class="about__paragraph">
-            I hold an Engineering degree and have a B1 level in English.
-            Currently, I am specializing in Full Stack Development with the aim
-            of creating and optimizing interactive, functional, and intuitive
-            websites. I am persistent, self-taught, and capable of working both
-            in a team and under pressure. My fascination with programming and
-            problem-solving has driven me to develop user-centered prototypes
-            using HTML, CSS, and JavaScript. As a technology enthusiast, I excel
-            in both independent and collaborative environments, demonstrating
-            resourcefulness and a strong ability to solve problems autonomously.
+            Since beginning my tech career in 2023 through intensive bootcamps
+            and self-taught dedication, I have focused on mastering the modern
+            web ecosystem. Currently pursuing a
+            <strong>Master's in Software Engineering</strong>, I combine
+            analytical problem-solving with creative development. I specialize
+            in building scalable applications with React, Node.js, and
+            JavaScript, while integrating cutting-edge AI tools. My priority is
+            always delivering user-centric design and clean, maintainable code.
           </p>
-          <!-- Texto adicional, inicialmente oculto -->
-          <p class="about__more-text hidden">
-            🌟 Highlights <br></br>🔭 I am currently working on Kdrama
-            Dataverse, a SPA that visualizes, filters, sorts, calculates
-            metrics, and offers interaction via chat by connecting to the OpenAI
-            API. <br></br>🌱 I am learning route rendering and code refactoring in
-            JavaScript. <br></br>🤝 I am looking to collaborate on front-end projects and
-            innovative web pages. <br></br>🤔 I am looking for help with expanding my
-            knowledge of advanced JavaScript and React.<br></br> 💬 Ask me about web
-            development, CSS designs, and JavaScript solutions. <br></br>💜 Fun fact: I
-            enjoy watching Asian series, I am a cat lover, and I love playing
-            video games.<br></br>
-          </p>
+
+          <div class="about__more-text hidden">
+            <p class="about__highlights-title">🌟 Highlights</p>
+            <ul class="about__list">
+              <li>
+                🔭 <strong>I am currently working on:</strong> My upgraded
+                portfolio using Next.js and actively collaborating on the
+                ChecaBien platform.
+              </li>
+              <li>
+                🌱 <strong>I am learning:</strong> Advanced cloud architectures
+                (Azure), Next.js optimization, and AI tool integrations.
+              </li>
+              <li>
+                🤝 <strong>I am looking to collaborate on:</strong> Innovative
+                full-stack web applications and tech hackathons.
+              </li>
+              <li>
+                💬 <strong>Ask me about:</strong> Frontend performance,
+                React/TypeScript development, and building solutions under
+                pressure.
+              </li>
+              <li>
+                💜 <strong>Fun fact:</strong> I enjoy Asian series, spending
+                time with my three cats (Alegría, Mateo, and Sprite), and
+                streaming video games as a Vtuber (you can find me on Twitch,
+                Kick, and TikTok as <strong>gatimixx</strong>!).
+              </li>
+            </ul>
+          </div>
+
           <a href="#" class="about__link" id="moreAboutMeLink">More about me</a>
         </div>
       </section>
       <section class="contact" id="contact">
-        <div class="contact__info">
-          <h1 class="contact__info info__title">LET’S CONNECT</h1>
-          <p class="contact__info info__text1">
-            Say hello at
-            <a id="openWindowButton" href="mailto:fatimapolgar2001@gmail.com"
-              >fatimapolgar2001@gmail.com</a
-            >
+        <div class="contact__content">
+          <h1 class="contact__title">LET'S CONNECT</h1>
+          <p class="contact__description">
+            I'm currently open to new opportunities and collaborations. Whether
+            you have a question, a project proposal, or just want to chat about
+            tech, my inbox is always open!
           </p>
-          <p class="contact__info info__text2">
-            For more info, here’s my
+
+          <a href="mailto:fatimapolgar2001@gmail.com" class="contact__button">
+            <i class="fa-regular fa-envelope"></i> Say Hello
+          </a>
+
+          <p class="contact__resume-text">
+            For more detailed info, you can check out my
             <a
-              id="openWindowButton"
-              href="https://drive.google.com/file/d/1B3hAehghohVdmNRfCZMHPI0IP5W9ifiQ/view?usp=sharing"
+              href="https://drive.google.com/file/d/1MY2Bwrysx4ZJyUhB9kmbUCpXq0lwdqF8/view?usp=sharing"
+              target="_blank"
+              class="contact__resume-link"
               >resume</a
-            >
+            >.
           </p>
-          <div class="contact__info info__icons">
+
+          <div class="contact__icons">
             <a
               href="https://www.linkedin.com/in/franchesca-zelaya/"
-              id="openWindowButton"
-              class="contact__info info__icon"
-              ><img src="images/linkdln.png"
-            /></a>
+              target="_blank"
+              class="contact__icon"
+              aria-label="LinkedIn"
+            >
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
             <a
               href="https://github.com/FranchescaF"
-              class="contact__info info__icon"
-              id="openWindowButton"
-              ><img src="images/github.png"
-            /></a>
+              target="_blank"
+              class="contact__icon"
+              aria-label="GitHub"
+            >
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a
+              href="https://twitch.tv/gatimixx"
+              target="_blank"
+              class="contact__icon"
+              aria-label="Twitch"
+            >
+              <i class="fa-brands fa-twitch"></i>
+            </a>
             <a
               href="https://twitter.com/FatimaZelayaC"
-              class="contact__info info__icon"
-              id="openWindowButton"
-              ><img src="images/twitter.png"
-            /></a>
-            <a
-              href="https://www.instagram.com/fatimazelayac/"
-              class="contact__info info__icon"
-              id="openWindowButton"
-              ><img src="images/instagram.png"
-            /></a>
+              target="_blank"
+              class="contact__icon"
+              aria-label="Twitter (X)"
+            >
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
           </div>
-        </div>
-        <div class="contact__form">
-          <form action="https://formspree.io/f/mkgnebkv" method="POST" class="form">
-            <div class="form__group">
-                <label for="name" class="form__label">Name</label>
-                <input type="text" id="name" name="name" class="form__input" placeholder="Fatima Zelaya" required />
-                <div class="error-message" id="name-error"></div>
-            </div>
-            <div class="form__group">
-                <label for="email" class="form__label">Email</label>
-                <input type="email" id="email" name="email" class="form__input" placeholder="you@example.com" required />
-                <div class="error-message" id="email-error"></div>
-            </div>
-            <div class="form__group">
-                <label for="subject" class="form__label">Subject</label>
-                <input type="text" id="subject" name="subject" class="form__input" placeholder="Subject" required />
-                <div class="error-message" id="subject-error"></div>
-            </div>
-            <div class="form__group">
-                <label for="message" class="form__label">Message</label>
-                <textarea id="message" name="message" class="form__textarea" placeholder="Your message..." required></textarea>
-                <div class="error-message" id="message-error"></div>
-            </div>
-            <button type="submit" class="form__submit">SUBMIT</button>
-        </form>
         </div>
       </section>
     </main>
-    <footer class="footer">© 2024 Franchesca Zelaya</footer>
+
+    <footer class="footer">
+      <p>© 2026 Franchesca Zelaya</p>
+    </footer>
     <script
       src="https://kit.fontawesome.com/3e670ceeb5.js"
       crossorigin="anonymous"

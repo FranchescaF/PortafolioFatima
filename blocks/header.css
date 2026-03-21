@@ -1,97 +1,154 @@
 .header {
+  position: fixed; /* Mantiene el header siempre visible arriba */
+  top: 0;
+  left: 0;
+  width: 100%;
   display: flex;
-  flex-direction: row;
   justify-content: space-between;
   align-items: center;
-  max-width: 100%;
-  padding: 24px 60px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra opcional */
+  padding: 20px 5%; /* % para adaptarse a cualquier pantalla */
+
+  /* Efecto Glassmorphism (Cristal) */
+  background-color: rgba(
+    248,
+    250,
+    252,
+    0.85
+  ); /* var(--bg-color) con 85% opacidad */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-bottom: 1px solid rgba(15, 23, 42, 0.05); /* Borde súper sutil */
+  z-index: 1000; /* Asegura que pase por encima de todo */
+  transition: var(--transition);
 }
 
-.header__title {
-  color: #c7c7c7;
-  font-size: 32px;
-  font-family: "Bebas Neue", Arial, serif;
-  margin: 0;
-}
-
-.header__options {
-  display: flex;
-  flex-direction: row;
-  gap: 20px;
-}
-
-.header__option a {
-  color: #c7c7c7;
+/* --- Logo (Tu inicial) --- */
+.header__logo {
+  font-family: var(--font-title);
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--text-primary);
   text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.header__dot {
+  color: var(--accent-color); /* El puntito azul vibrante */
+}
+
+/* --- Navegación Desktop --- */
+.header__list {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.header__link {
+  font-family: var(--font-text);
   font-size: 16px;
-  font-family: "Manrope", Arial, serif;
-  transition: color 0.3s, border-bottom 0.3s;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: var(--transition);
+  position: relative;
 }
 
-.header__option:hover {
-  color: #d3e97a;
-  border-bottom: 2px solid #d3e97a; /* Línea inferior al pasar el ratón */
+.header__link:hover {
+  color: var(--accent-color);
 }
 
-/* Adaptabilidad para pantallas grandes (Desktop) */
-@media (min-width: 1024px) {
+/* Animación de línea inferior al pasar el mouse */
+.header__link::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--accent-color);
+  transition: width 0.3s ease;
+}
+
+.header__link:hover::after {
+  width: 100%;
+}
+
+/* Botón Menú Móvil (Oculto en pantallas grandes) */
+.header__menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.header__menu-btn:hover {
+  color: var(--accent-color);
+}
+
+/* ==========================================================================
+   RESPONSIVE (Tablets y Móviles)
+   ========================================================================== */
+@media (max-width: 768px) {
   .header {
-    padding: 24px 80px;
+    padding: 16px 5%;
   }
 
-  .header__title {
-    font-size: 36px; /* Tamaño más grande para pantallas grandes */
+  .header__logo {
+    font-size: 24px;
   }
 
-  .header__options {
-    gap: 30px;
+  /* 1. Mostramos el botón de hamburguesa */
+  .header__menu-btn {
+    display: block;
   }
 
-  .header__option a {
-    font-size: 18px;
-  }
-}
+  /* 2. Convertimos el menú en un dropdown (desplegable) oculto por defecto */
+  .header__nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--surface-color); /* Fondo blanco sólido */
+    border-bottom: 1px solid rgba(15, 23, 42, 0.05);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
 
-/* Adaptabilidad para tablets (pantallas medianas) */
-@media (min-width: 768px) and (max-width: 1023px) {
-  .header {
-    padding: 20px 40px;
-  }
-
-  .header__title {
-    font-size: 28px; /* Ajustamos el tamaño de fuente */
-  }
-
-  .header__options {
-    gap: 25px;
+    /* Propiedades para la animación de entrada */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
   }
 
-  .header__option a {
-    font-size: 17px;
+  /* 3. Esta clase se activará con JavaScript para mostrar el menú */
+  .header__nav.is-active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
   }
-}
 
-/* Adaptabilidad para móviles (pantallas pequeñas) */
-@media (max-width: 767px) {
-  .header {
+  .header__list {
     flex-direction: column;
     align-items: center;
-    padding: 16px 20px;
+    gap: 0;
+    padding: 20px 0;
   }
 
-  .header__title {
-    font-size: 24px; /* Tamaño más pequeño para móviles */
-    text-align: center; /* Centramos el título en pantallas pequeñas */
+  .header__item {
+    width: 100%;
+    text-align: center;
   }
 
-  .header__options {
-    flex-direction: row;
-    gap: 12px;
-    margin-top: 16px;
+  .header__link {
+    display: block;
+    padding: 15px 0;
+    font-size: 18px;
   }
 
-  .header__option a {
-    font-size: 16px;
+  .header__link::after {
+    display: none; /* Quitamos la animación de la línea en móviles */
   }
 }

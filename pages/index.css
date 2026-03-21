@@ -1,46 +1,94 @@
-@import url("../vendor/normalize.css");
-@import url("../fonts/inter.css");
-@import url("../blocks/about.css");
-@import url("../blocks/contact.css");
-@import url("../blocks/header.css");
-@import url("../blocks/profile.css");
-@import url("../blocks/projects.css");
-@import url("../blocks/skills.css");
+/* 1. IMPORTACIÓN DE FUENTES Y NORMALIZE */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap');
+@import url('../vendor/normalize.css');
 
+/* 2. IMPORTACIÓN DE BLOQUES BEM */
+@import url('../blocks/header.css');
+@import url('../blocks/profile.css');
+@import url('../blocks/about.css');
+@import url('../blocks/skills.css');
+@import url('../blocks/projects.css');
+@import url('../blocks/contact.css');
+
+/* 3. VARIABLES GLOBALES (Tema Claro Profesional) */
+:root {
+  /* Paleta de colores */
+  --bg-color: #f8fafc; /* Fondo principal (un gris muuuuy sutil, casi blanco) */
+  --surface-color: #ffffff; /* Blanco puro para tarjetas y contenedor central */
+  --text-primary: #0f172a; /* Texto principal oscuro (casi negro) */
+  --text-secondary: #475569; /* Texto secundario grisáceo para subtítulos */
+  --accent-color: #2563eb; /* Azul tech vibrante para botones y enlaces */
+  --accent-hover: #1d4ed8; /* Azul más oscuro para interacciones */
+
+  /* Tipografía */
+  --font-title: 'Outfit', sans-serif;
+  --font-text: 'Inter', sans-serif;
+
+  /* Extras */
+  --transition: all 0.3s ease;
+  --radius-md: 8px;
+}
+
+/* 4. RESETEO BÁSICO */
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-body {
-  font-family: "Montserrat", sans-serif;
-  background-color: black;
-  color: white;
-  line-height: 1.6;
-  height: 100%; /* Asegura que el body y el html ocupen toda la altura */
-  overflow: auto; /* Permite el desplazamiento si es necesario */
-  margin: 0; /* Elimina el margen por defecto */
-  box-sizing: border-box;
+html {
+  scroll-behavior: smooth;
+  height: 100%;
 }
 
-/* Estilos para desktop (pantallas grandes) */
+/* 5. ESTILOS BASE DEL BODY */
+body {
+  font-family: var(--font-text);
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100%;
+  overflow-x: hidden; /* Evita el molesto scroll horizontal */
+}
+
+/* Estilos de Títulos Generales */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-title);
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+/* Enlaces generales */
+a {
+  text-decoration: none;
+  color: var(--accent-color);
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+/* 6. TIPOGRAFÍA RESPONSIVE */
 @media (min-width: 1024px) {
   body {
-    font-size: 18px; /* Tamaño de fuente más grande para pantallas de escritorio */
+    font-size: 18px;
   }
 }
 
-/* Estilos para tablets (pantallas medianas) */
 @media (min-width: 768px) and (max-width: 1023px) {
   body {
-    font-size: 16px; /* Ajusta el tamaño de la fuente para tabletas */
+    font-size: 16px;
   }
 }
 
-/* Estilos para móviles (pantallas pequeñas) */
 @media (max-width: 767px) {
   body {
-    font-size: 14px; /* Tamaño de fuente más pequeño para móviles */
+    font-size: 15px; /* Ligeramente más grande que 14px para mejor lectura en móvil */
   }
 }

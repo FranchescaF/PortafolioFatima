@@ -1,315 +1,247 @@
-h3,
-h4,
-p,
-span {
-  margin: 0;
-  padding: 0;
+.projects {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 5% 60px;
 }
 
-/* Projects Section */
-.projects {
-  margin-top: 80px;
+/* --- Cabecera de la sección --- */
+.projects__header {
+  margin-bottom: 60px;
   text-align: center;
-  margin-bottom: 100px;
-  padding: 15px;
 }
 
 .projects__title {
-  font-size: 76px;
-  margin-bottom: 10px;
-  font-family: "Bebas Neue", Arial, serif;
-  width: 600px;
-  margin-top: 80px;
-  padding: 0px;
-  color: #c7c7c7;
-  font-size: 101px;
-  line-height: 0.9;
+  font-family: var(--font-title);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 16px;
 }
 
 .projects__subtitle {
-  font-size: 1.2em;
-  color: #c7c7c7;
-  width: 600px;
-}
-.projects__header {
-  text-align: left;
-  margin-left: 108px;
+  font-family: var(--font-text);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
 }
 
+/* --- Lista de Proyectos --- */
 .projects__list {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 20px;
-}
-
-.projects__one {
-  margin-top: 80px;
-  margin-bottom: 120px;
-  width: 100%;
-  max-width: 1224px;
-  display: flex;
-  flex-direction: row;
-  gap: 20px;
-}
-
-.one__conteiner1 {
-  display: flex;
-  justify-content: center;
-  align-items: center;
   flex-direction: column;
-  background-color: #1a1a1a;
-  width: 600px;
-  max-width: 100%;
-  height: auto;
-  padding: 20px;
-  border-radius: 8px;
+  gap: 80px; /* Gran espacio entre proyectos para respirar */
+}
+
+/* --- Tarjeta Individual de Proyecto --- */
+.projects__one {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background-color: var(--surface-color);
+  padding: 32px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.05);
+  transition: var(--transition);
+}
+
+.projects__one:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px -10px rgba(15, 23, 42, 0.12);
+}
+
+/* --- Lado Izquierdo: Imagen --- */
+.one__conteiner1 {
+  flex: 1;
+  width: 100%;
+  background-color: var(
+    --bg-color
+  ); /* Fondo gris claro para contrastar la imagen */
+  border-radius: 16px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
 }
 
 .one__title-image {
+  font-family: var(--font-text);
   font-size: 14px;
-  font-weight: 500;
-  color: white;
-  background-color: #0a0a0a;
-  text-align: left;
+  font-weight: 600;
+  color: var(--accent-color);
+  background-color: rgba(37, 99, 235, 0.1); /* Fondo azul translúcido */
   padding: 8px 16px;
   border-radius: 50px;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
 }
 
 .one__image {
   width: 100%;
-  max-width: 486px;
   height: auto;
-  border-radius: 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
 }
 
+.projects__one:hover .one__image {
+  transform: scale(1.02); /* Pequeño zoom al pasar el mouse por la tarjeta */
+}
+
+/* --- Lado Derecho: Información --- */
 .one__conteiner2 {
   flex: 1;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  text-align: left;
-  padding: 20px;
 }
 
 .one__title {
-  font-size: 32px;
-  margin-bottom: 10px;
-  color: #d3e97a;
+  font-family: var(--font-title);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 16px;
 }
 
 .one__subtitle {
-  font-size: 1em;
-  margin-bottom: 20px;
-  line-height: 1.5;
-  color: #c7c7c7;
+  font-size: 16px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 24px;
 }
 
+/* --- Caja de Información (Tech Stack & Role) --- */
 .project-info {
-  background-color: #111;
-  padding: 15px;
-  border-radius: 8px;
-  margin-bottom: 20px;
+  background-color: var(--bg-color);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 32px;
+  border: 1px solid rgba(15, 23, 42, 0.05);
 }
 
 .project-info__title {
-  font-size: 1.2em;
-  margin-bottom: 10px;
-  color: #d3e97a;
+  display: none; /* Ocultamos el título "Project Info" para hacerlo más limpio */
 }
 
 .info {
   display: flex;
-  justify-content: space-between;
-  font-size: 1em;
-  color: #c7c7c7;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .info__item {
   display: flex;
-  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px dashed rgba(15, 23, 42, 0.1);
+  padding-bottom: 8px;
+}
+
+.info__item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
 }
 
 .info__title {
-  font-weight: bold;
-  margin-bottom: 5px;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 14px;
 }
 
+.info__detail {
+  color: var(--accent-color);
+  font-weight: 500;
+  font-size: 14px;
+  text-align: right;
+}
+
+/* --- Botones de Acción --- */
 .button {
   display: flex;
-  justify-content: space-around;
-  gap: 10px;
+  gap: 16px;
+  flex-wrap: wrap;
 }
 
 .button__live-demo,
 .button__github {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: #d3e97a;
-  padding: 10px 20px;
-  border-radius: 5px;
-  text-decoration: none;
-  font-weight: bold;
-  transition: color 0.3s ease;
-  border: 2px solid #d3e97a;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-family: var(--font-text);
+  font-weight: 600;
+  font-size: 15px;
+  transition: var(--transition);
 }
 
-.button__live-demo img,
-.button__github img {
+/* Botón Principal (Live Demo) */
+.button__live-demo {
+  background-color: var(--accent-color);
+  color: #ffffff;
+  border: 1px solid var(--accent-color);
+}
+
+.button__live-demo:hover {
+  background-color: var(--accent-hover);
+  border-color: var(--accent-hover);
+  transform: translateY(-2px);
+  color: #ffffff;
+}
+
+/* Botón Secundario (GitHub) */
+.button__github {
+  background-color: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--text-secondary);
+}
+
+.button__github:hover {
+  background-color: var(--text-primary);
+  color: #ffffff;
+  border-color: var(--text-primary);
+  transform: translateY(-2px);
+}
+
+.button img {
   width: 20px;
   height: 20px;
-  margin-left: 5px;
+  margin-left: 8px;
+  /* Invertir color si el fondo es oscuro */
+  filter: brightness(0) invert(1);
 }
 
-/* Adaptabilidad para pantallas grandes (Desktop) */
-@media (min-width: 1024px) {
-  .projects__title {
-    font-size: 76px;
-    width: 600px;
-  }
-
-  .projects__subtitle {
-    width: 600px;
-  }
-
-  .projects__list {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 20px;
-  }
-
-  .projects__one {
-    display: flex;
-    flex-direction: row;
-    gap: 20px;
-  }
-
-  .one__conteiner1 {
-    width: 600px;
-  }
-
-  .one__image {
-    width: 100%;
-    max-width: 486px;
-  }
-
-  .one__title {
-    font-size: 32px;
-  }
-
-  .one__subtitle {
-    font-size: 1em;
-  }
+.button__github img {
+  filter: none; /* El logo de github por defecto es oscuro */
 }
 
-/* Adaptabilidad para tabletas (pantallas medianas) */
-@media (min-width: 768px) and (max-width: 1023px) {
-  .projects__title {
-    font-size: 60px;
-    width: 80%;
-  }
+.button__github:hover img {
+  filter: brightness(0) invert(1); /* Se vuelve blanco al hacer hover */
+}
 
-  .projects__subtitle {
-    width: 80%;
-    font-size: 1.1em;
-  }
-
+/* ==========================================================================
+   RESPONSIVE (Tablets y Móviles)
+   ========================================================================== */
+@media (max-width: 992px) {
   .projects__one {
     flex-direction: column;
-    gap: 30px;
+    padding: 24px;
   }
 
-  .one__conteiner1 {
+  .one__conteiner1,
+  .one__conteiner2 {
     width: 100%;
-    padding: 16px;
   }
 
-  .one__title-image {
-    font-size: 12px;
-  }
-
-  .one__image {
-    max-width: 100%;
-  }
-
-  .one__title {
-    font-size: 28px;
-  }
-
-  .one__subtitle {
-    font-size: 0.9em;
-  }
-
-  .project-info__title {
-    font-size: 1.1em;
-  }
-
-  .info {
-    font-size: 0.9em;
+  .button {
+    flex-direction: column;
   }
 
   .button__live-demo,
   .button__github {
-    font-size: 14px;
-    padding: 8px 16px;
-  }
-}
-
-/* Adaptabilidad para dispositivos móviles (pantallas pequeñas) */
-@media (max-width: 767px) {
-  .projects__title {
-    font-size: 45px;
     width: 100%;
-  }
-
-  .projects__subtitle {
-    width: 100%;
-    font-size: 1em;
-  }
-
-  .projects__header {
-    margin: 20px;
-  }
-  .projects__one {
-    flex-direction: column;
-    gap: 40px;
-  }
-
-  .one__conteiner1 {
-    width: 100%;
-    padding: 12px;
-  }
-
-  .one__title-image {
-    font-size: 12px;
-  }
-
-  .one__image {
-    width: 100%;
-  }
-
-  .one__title {
-    font-size: 24px;
-  }
-
-  .one__subtitle {
-    font-size: 0.9em;
-  }
-
-  .project-info__title {
-    font-size: 1em;
-  }
-
-  .info {
-    font-size: 0.8em;
-  }
-
-  .button__live-demo,
-  .button__github {
-    font-size: 12px;
-    padding: 8px 14px;
   }
 }

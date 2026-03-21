@@ -1,194 +1,157 @@
-/* Contenedor del perfil */
 .profile {
   display: flex;
-  flex-direction: row;
+  align-items: center;
   justify-content: space-between;
-  flex-wrap: wrap;
-  max-width: 1224px;
-  margin: 30px auto 80px auto;
-  padding: 0 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+  /* 140px de padding top evita que el header flotante tape tu contenido */
+  padding: 140px 5% 80px;
+  gap: 60px;
+  min-height: 100vh; /* Hace que el hero ocupe al menos la pantalla completa */
 }
 
-/* Contenido del perfil */
+/* --- Contenedor de Texto --- */
 .profile__content {
   flex: 1;
-  margin: 160px 80px 180px 0px;
-  max-width: 100%;
+  max-width: 600px;
 }
 
-.profile__img {
-  flex: 1;
-  max-width: 600px;
-  width: 100%;
-  background-color: #c7c7c7;
-  border-radius: 16px;
-  height: 100%;
+.profile__greeting {
+  display: inline-block;
+  font-family: var(--font-text);
+  font-weight: 600;
+  color: var(--accent-color);
+  margin-bottom: 16px;
+  font-size: 18px;
+  letter-spacing: 1px;
 }
 
 .profile__title {
-  color: #c7c7c7;
-  font-size: 101px;
-  font-family: "Bebas Neue", Arial, serif;
-  line-height: 0.9;
-  margin: 0;
+  /* clamp() hace que el tamaño sea responsivo automáticamente */
+  font-size: clamp(3rem, 5vw + 1rem, 5rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.profile__role {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 24px;
 }
 
 .profile__subtitle {
-  margin: 8px 0 40px 0;
+  font-size: 18px;
+  color: var(--text-secondary);
+  margin-bottom: 40px;
+  line-height: 1.8;
+}
+
+/* --- Botones y Redes --- */
+.profile__actions {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
 }
 
 .profile__button {
-  border-radius: 100px;
-  width: 187px;
-  padding: 20px 24px;
-  display: flex;
+  display: inline-flex;
   align-items: center;
-  justify-content: space-around;
-  gap: 10px;
+  gap: 12px;
+  background-color: var(--accent-color);
+  color: #ffffff; /* Forzamos blanco para contraste con el acento azul */
+  padding: 16px 36px;
+  border-radius: 50px;
+  font-family: var(--font-text);
+  font-weight: 600;
   font-size: 16px;
-  font-weight: bold;
-  background-color: #d3e97a;
-  border: none;
-  cursor: pointer;
-  transition: background-color 0.3s;
-}
-
-.profile__button a {
-  text-decoration: none;
-  color: black;
+  box-shadow: 0 10px 20px -10px var(--accent-color);
 }
 
 .profile__button:hover {
-  background-color: #c3d767;
+  background-color: var(--accent-hover);
+  transform: translateY(-3px);
+  color: #ffffff;
 }
 
-.profile__redes {
+.profile__socials {
   display: flex;
   gap: 16px;
-  margin-top: 20px;
 }
 
 .profile__icon {
-  background-color: #222222;
-  color: #d3e97a;
-  width: 64px; /* Aumentado el tamaño del contenedor del icono */
-  height: 64px; /* Aumentado el tamaño del contenedor del icono */
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 50px;
+  height: 50px;
   border-radius: 50%;
-  transition: background-color 0.3s;
-  text-decoration: none;
+  background-color: var(--surface-color); /* Blanco de tarjeta */
+  color: var(--text-primary);
+  font-size: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Sombra muy sutil */
 }
+
 .profile__icon:hover {
-  background-color: #333333;
+  background-color: var(--accent-color);
+  color: #ffffff;
+  transform: translateY(-3px);
 }
 
-.icon {
-  width: 32px; /* Aumentado el tamaño del icono */
-  height: 32px; /* Aumentado el tamaño del icono */
+/* --- Imagen de Perfil --- */
+.profile__image-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 500px;
 }
 
-/* Estilos para pantallas grandes (Desktop) */
-@media (min-width: 1024px) {
+.profile__img {
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+  /* Una sombra suave le da profundidad y lo separa del fondo claro */
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+  border: 4px solid #ffffff;
+}
+
+/* ==========================================================================
+   RESPONSIVE (Tablets y Móviles)
+   ========================================================================== */
+@media (max-width: 992px) {
   .profile {
-    display: flex;
-    justify-content: center;
+    flex-direction: column-reverse; /* Pasamos la imagen arriba y el texto abajo */
+    text-align: center;
+    padding-top: 120px;
+    gap: 40px;
   }
 
   .profile__content {
-    margin: 0px;
-    padding: 20px;
-  }
-
-  .profile__title {
-    font-size: 101px;
-    justify-content: center;
+    display: flex;
+    flex-direction: column;
     align-items: center;
   }
 
-  .profile__button {
-    width: 187px;
+  .profile__actions {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile {
+    padding-top: 100px;
+  }
+
+  .profile__subtitle {
     font-size: 16px;
   }
-  .profile__redes {
+
+  .profile__button {
+    width: 100%;
     justify-content: center;
-  }
-  .profile__icon {
-    width: 64px;
-    height: 64px;
-  }
-
-  .icon {
-    width: 32px;
-    height: 32px;
-  }
-}
-
-/* Estilos para tabletas (pantallas medianas) */
-@media (min-width: 768px) and (max-width: 1023px) {
-  .profile {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .profile__content {
-    margin: 100px 40px 120px 40px;
-  }
-
-  .profile__title {
-    font-size: 80px;
-    text-align: center;
-  }
-
-  .profile__button {
-    width: 160px;
-    font-size: 14px;
-  }
-
-  .profile__icon {
-    width: 56px;
-    height: 56px;
-  }
-
-  .icon {
-    width: 28px;
-    height: 28px;
-  }
-}
-
-/* Estilos para dispositivos móviles (pantallas pequeñas) */
-@media (max-width: 767px) {
-  .profile {
-    flex-direction: column;
-    align-items: center;
-    padding: 16px;
-    margin-top: 0px;
-    padding-top: 0px;
-  }
-
-  .profile__content {
-    margin: 50px 20px 80px 20px;
-  }
-
-  .profile__title {
-    font-size: 60px;
-    text-align: center;
-  }
-
-  .profile__button {
-    width: 140px;
-    font-size: 14px;
-    padding: 16px 20px;
-  }
-
-  .profile__icon {
-    width: 48px;
-    height: 48px;
-  }
-
-  .icon {
-    width: 24px;
-    height: 24px;
   }
 }
