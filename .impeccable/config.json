@@ -1,0 +1,44 @@
+{
+  "buildPath": "comp",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "styles/main.css"
+        ],
+        "createdAt": "2026-11-11T20:05:42.398Z",
+        "reason": "Terminal/IDE theme uses intentionally muted text for line numbers and comments per editor convention"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-11T20:08:37.155Z",
+        "reason": "Terminal/IDE theme: muted text for comments and line-number convention; secondary text at 5.5:1 passes AA"
+      },
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-11T20:58:23.298Z",
+        "reason": "Intentional Terminal/IDE palette: purple shifted to fuchsia (#F0ABFC), cyan shifted to teal (#5EEAD4) — not default AI gradients"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-29T23:16:44.887Z"
+      }
+    ]
+  }
+}

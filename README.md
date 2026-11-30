@@ -1,24 +1,68 @@
-# Portafolio de Proyectos
+# Franchesca Zelaya — Portfolio
 
-# Hi 👋, I'm Franchesca Zelaya
+Portafolio profesional con estilo Terminal/IDE, construido con HTML, CSS y JavaScript puro.
 
-### :octocat: About Me
+**[franchescaf.github.io/PortafolioFatima](https://franchescaf.github.io/PortafolioFatima/)**
 
-Graduate in Engineering (B1 English level), currently specializing as a Full Stack Developer to create and optimize interactive websites that are functional and intuitive. I am persistent and self-taught, with the ability to work in a team and under pressure. Fascinated by programming and solutions, I decided to develop prototypes using HTML, CSS, and JS through user-centered projects. As a technology enthusiast, I can work independently and in a team, I am resourceful in problem-solving, and I am self-taught.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222?style=flat&logo=github&logoColor=white)
 
-### 🌟 Highlights
+## Características
 
-- 🔭 I am currently working on Kdrama Dataverse, a SPA that visualizes, filters, sorts, calculates metrics, and offers interaction via chat by connecting to the OpenAI API.
-- 🌱 I am learning route rendering and code refactoring in JavaScript.
-- 🤝 I am looking to collaborate on front-end projects and innovative web pages.
-- 🤔 I am looking for help with expanding my knowledge of advanced JavaScript and React.
-- 💬 Ask me about web development, CSS designs, and JavaScript solutions.
-- 💜 Fun fact: I enjoy watching Asian series, I am a cat lover, and I love playing video games.
+- **Tema Terminal/IDE** — barra de tabs, números de línea y status bar
+- **Paleta púrpura/lila** — tema oscuro y claro con colores personalizados
+- **Bilingüe** — toggle español / inglés con persistencia en localStorage
+- **Animaciones** — efecto typing secuencial en el hero, scroll-reveal en secciones
+- **Cursor personalizado** — cursor circular lila acorde a la paleta
+- **Certificados** — carrusel con 9 certificaciones y lightbox para visualización
+- **CV descargable** — curriculum en PDF
+- **Responsive** — adaptado a desktop, tablet y mobile
+- **Accesible** — `prefers-reduced-motion`, semántica HTML, atributos ARIA
 
-### 📚 Education
+## Stack
 
-- **Web Developer** | Laboratoria Bootcamp | May - October 2024
-- **Web Developer** | TripleTen Bootcamp | July 2023 - October 2024
-- **Textile Engineering** | Universidad Nacional Mayor de San Marcos | March 2018 - December 2022
+| Categoría | Tecnologías |
+|-----------|------------|
+| Estructura | HTML5 semántico |
+| Estilos | CSS3, custom properties, media queries |
+| Interactividad | JavaScript vanilla (ES6+) |
+| Tipografía | JetBrains Mono, IBM Plex Sans |
+| Iconos | Font Awesome 6.5 |
+| Hosting | GitHub Pages |
 
-[Link](https://franchescaf.github.io/PortafolioFatima/)
+## Estructura
+
+```
+PortafolioFatima/
+├── index.html
+├── styles/main.css
+├── scripts/main.js
+├── assets/
+│   ├── favicon.svg
+│   ├── certs/
+│   ├── cv-franchesca-zelaya.pdf
+│   └── photo-professional.jpg
+└── images/
+```
+
+## Desarrollo local
+
+```bash
+npx serve
+```
+
+## Sobre mí
+
+Desarrolladora Full Stack basada en Lima, Perú. Experiencia en construcción y optimización de aplicaciones web escalables, integración de sistemas, gestión de bases de datos e implementación de IA en proyectos.
+
+- Desarrolladora FullStack Jr en MUSA
+- Ing. de Sistemas e Informática — Universidad Continental
+- Bachiller en Ingeniería — UNMSM
+
+## Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/franchesca-zelaya/)
+- [GitHub](https://github.com/FranchescaF)
+- [Email](mailto:fatimapolgar2001@gmail.com)
