@@ -1,8 +1,8 @@
-# Franchesca Zelaya — Portfolio
+# Franchesca Zelaya — Portafolio
 
 Portafolio profesional con estilo Terminal/IDE, construido con HTML, CSS y JavaScript puro.
 
-**[franchescaf.github.io/PortafolioFatima](https://franchescaf.github.io/PortafolioFatima/)**
+**<a href="https://franchescaf.github.io/PortafolioFatima/" target="_blank">franchescaf.github.io/PortafolioFatima</a>**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
@@ -49,8 +49,12 @@ PortafolioFatima/
 
 ## Desarrollo local
 
+Abre `index.html` directamente en el navegador, o usa cualquier servidor estático:
+
 ```bash
-npx serve
+# Con Live Server de VS Code: click derecho → Open with Live Server
+# O con Python:
+python -m http.server 3000
 ```
 
 ## Sobre mí
@@ -63,6 +67,6 @@ Desarrolladora Full Stack basada en Lima, Perú. Experiencia en construcción y 
 
 ## Contacto
 
-- [LinkedIn](https://www.linkedin.com/in/franchesca-zelaya/)
-- [GitHub](https://github.com/FranchescaF)
-- [Email](mailto:fatimapolgar2001@gmail.com)
+- <a href="https://www.linkedin.com/in/franchesca-zelaya/" target="_blank">LinkedIn</a>
+- <a href="https://github.com/FranchescaF" target="_blank">GitHub</a>
+- <a href="https://mail.google.com/mail/?view=cm&fs=1&to=fatimapolgar2001@gmail.com" target="_blank">Email</a>
